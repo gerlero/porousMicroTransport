@@ -22,7 +22,7 @@ wheels = [
 
 [[package]]
 name = "foamlib"
-version = "1.10.6"
+version = "1.10.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aioshutil" },
@@ -31,9 +31,9 @@ dependencies = [
     { name = "rich" },
     { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e4/b3/e7008e6fa8995caf58b75a050b8db81c756a69c3c8c1c3147516beebda53/foamlib-1.10.6.tar.gz", hash = "sha256:77187d6f626bad71fb5e77b3b7db5b22af4c556f5a940fd915b089a04db7aac5", size = 96914, upload-time = "2026-11-24T13:42:23.036Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6d/c2/634aa38b07888a35f76a5f9e972928dc77321d3897c896a30e07c1190df7/foamlib-1.10.7.tar.gz", hash = "sha256:c0a4e64199973ad597d7190c2fd6fe16a0348fdf9127325874e78bfa58982576", size = 97004, upload-time = "2026-12-01T14:25:12.26Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/71/f54d1eb2672858fc9fb6c6ced6fff1b17f53a77c47dadde0716feb2c9a9a/foamlib-1.10.6-py3-none-any.whl", hash = "sha256:d0aba13f8ef12b4318310dcc2b7ccb3ee5d81445d6e7dc51a5e62629785fa7ab", size = 106866, upload-time = "2026-11-24T13:42:21.69Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/c3/ecf9ef0cb6bd3e4b254848b10445f07f4843bfd23e7b14fa003891ccddad/foamlib-1.10.7-py3-none-any.whl", hash = "sha256:e4c7c67cba55ea7c805d178bbe3c9b0b93a30f1d505019a6769ae2419f280bdc", size = 106957, upload-time = "2026-12-01T14:25:10.843Z" },
 ]
 
 [[package]]
@@ -198,7 +198,7 @@ test = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "foamlib", specifier = ">=1.10.6,<2" },
+    { name = "foamlib", specifier = ">=1.10.7,<2" },
     { name = "fronts", specifier = ">=1.2,<2" },
     { name = "numpy", specifier = ">=2.5.5,<3" },
     { name = "pytest", specifier = ">=7,<10" },
@@ -208,7 +208,7 @@ dev = [
 ]
 lint = [{ name = "ruff", specifier = ">=0.17.6,<0.18" }]
 test = [
-    { name = "foamlib", specifier = ">=1.10.6,<2" },
+    { name = "foamlib", specifier = ">=1.10.7,<2" },
     { name = "fronts", specifier = ">=1.2,<2" },
     { name = "numpy", specifier = ">=2.5.5,<3" },
     { name = "pytest", specifier = ">=7,<10" },
